@@ -402,8 +402,6 @@
               rgba(96,165,250,.10)) !important;            /* same soft blue wash */
   box-shadow: var(--shadow);
 }
-
-
 /* Content width */
 .content-text{ max-width:900px; }
 
@@ -496,6 +494,299 @@
 .azure .table-responsive.card{
   padding: 6px 6px 0 6px;          /* soft inset around the table */
   border-radius: var(--radius);
+}
+/* ========================================
+   AZURE SERVICES PAGE - FIXED STYLES
+   ======================================== */
+
+/* Force dark background on the entire azure section */
+.azure {
+  background: var(--bg) !important;
+  color: var(--text) !important;
+}
+
+/* Text color overrides */
+.azure .text-dark { 
+  color: var(--text) !important; 
+}
+
+.azure .text-secondary,
+.azure .text-muted { 
+  color: var(--muted) !important; 
+}
+
+/* Hero Section */
+.azure .hero-section .border-start {
+  border-left-width: 6px !important;
+  border-left-color: rgba(147, 197, 253, 0.55) !important;
+}
+
+.azure .hero-section > div {
+  border-radius: 14px !important;
+  background: linear-gradient(
+    180deg,
+    rgba(96, 165, 250, 0.18),
+    rgba(96, 165, 250, 0.10)
+  ) !important;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  box-shadow: var(--shadow);
+}
+
+/* Content wrapper */
+.content-text { 
+  max-width: 900px; 
+}
+
+/* Cards */
+.azure .card.tone {
+  background: linear-gradient(
+    180deg,
+    var(--surface),
+    rgba(255, 255, 255, 0.02)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius);
+  color: var(--text);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.azure .card.tone:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
+}
+
+/* Card headers */
+.azure .card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.9rem 1rem 0.2rem 1rem;
+}
+
+.azure .card-head h4 { 
+  margin: 0; 
+  color: var(--text);
+}
+
+.azure .tag {
+  background: linear-gradient(180deg, var(--brand), var(--brand-2));
+  color: #0b1220;
+  border-radius: 999px;
+  padding: 0.25rem 0.6rem;
+  font-weight: 700;
+  font-size: 0.8rem;
+}
+
+/* Panels inside cards */
+.azure .panel {
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.03),
+    rgba(255, 255, 255, 0.02)
+  );
+  border-radius: 12px;
+  padding: 0.9rem;
+}
+
+.azure .panel-accent {
+  border-color: rgba(96, 165, 250, 0.35);
+  background: rgba(96, 165, 250, 0.10);
+}
+
+/* Cost cards */
+.azure .center { 
+  text-align: center; 
+}
+
+.azure .text-accent { 
+  color: var(--brand) !important; 
+}
+
+/* Benefit pills */
+.azure .pill {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, var(--brand), var(--brand-2));
+  margin-right: 0.6rem;
+}
+
+/* ========================================
+   TABLE STYLES - FIXED
+   ======================================== */
+
+/* Table container - dark background */
+.azure .table-responsive.card {
+  background: linear-gradient(
+    180deg,
+    rgba(17, 24, 39, 0.95),
+    rgba(17, 24, 39, 0.85)
+  ) !important;
+  border: 1px solid rgba(96, 165, 250, 0.2);
+  border-radius: var(--radius);
+  padding: 0;
+  overflow: hidden;
+}
+
+/* Table base styles */
+.azure .azure-table {
+  color: var(--text) !important;
+  background: transparent !important;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin-bottom: 0 !important;
+}
+
+/* Table header */
+.azure .azure-table thead {
+  background: linear-gradient(
+    180deg,
+    rgba(96, 165, 250, 0.20),
+    rgba(96, 165, 250, 0.14)
+  ) !important;
+}
+
+.azure .azure-table thead tr {
+  border-bottom: 2px solid rgba(96, 165, 250, 0.3) !important;
+}
+
+.azure .azure-table th {
+  color: #e7edf4 !important;
+  font-weight: 700 !important;
+  background: transparent !important;
+  border-bottom: 2px solid rgba(96, 165, 250, 0.3) !important;
+  padding: 16px 18px !important;
+  vertical-align: middle;
+  font-size: 0.95rem;
+  letter-spacing: 0.3px;
+}
+
+/* Table body */
+.azure .azure-table tbody {
+  background: rgba(17, 24, 39, 0.5) !important;
+}
+
+.azure .azure-table td {
+  color: var(--text) !important;
+  background: transparent !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-bottom: none !important;
+  padding: 14px 18px !important;
+  vertical-align: middle;
+}
+
+/* Alternating row colors */
+.azure .azure-table tbody tr:nth-child(odd) {
+  background: rgba(255, 255, 255, 0.02) !important;
+}
+
+.azure .azure-table tbody tr:nth-child(even) {
+  background: rgba(17, 24, 39, 0.3) !important;
+}
+
+/* Hover effect */
+.azure .azure-table tbody tr:hover {
+  background: rgba(96, 165, 250, 0.08) !important;
+  transition: background 0.2s ease;
+}
+
+/* Lists inside table cells */
+.azure .azure-table ul {
+  color: var(--muted) !important;
+  margin: 8px 0 0 0;
+  padding-left: 18px;
+}
+
+.azure .azure-table ul li {
+  color: var(--muted) !important;
+  margin: 4px 0;
+}
+
+/* Chips/badges in table */
+.azure .chip {
+  display: inline-block;
+  border-radius: 999px;
+  padding: 0.3rem 0.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #e7edf4 !important;
+  background: rgba(255, 255, 255, 0.08);
+  font-weight: 600;
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.azure .chip-ok {
+  border-color: rgba(52, 211, 153, 0.4);
+  background: rgba(52, 211, 153, 0.15);
+  color: #6ee7b7 !important;
+}
+
+/* Primary text in table */
+.azure .azure-table .text-primary {
+  color: #93c5fd !important;
+  font-weight: 700;
+}
+
+/* Remove any Bootstrap overrides */
+.azure .table {
+  --bs-table-bg: transparent !important;
+  --bs-table-color: var(--text) !important;
+}
+
+/* Badge overrides */
+.azure .badge {
+  background: linear-gradient(180deg, #93c5fd, #a5b4fc) !important;
+  color: #0b1220 !important;
+  font-weight: 600;
+  padding: 0.35rem 0.65rem;
+  font-size: 0.85rem;
+}
+
+/* Neutralize Bootstrap utilities */
+.azure .bg-light {
+  background: rgba(255, 255, 255, 0.06) !important;
+  color: var(--text) !important;
+}
+
+.azure .bg-primary,
+.azure .bg-warning,
+.azure .bg-success,
+.azure .bg-info,
+.azure .bg-danger {
+  background: transparent !important;
+}
+
+/* Lead text */
+.azure .lead {
+  color: var(--muted) !important;
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+/* Display headings */
+.azure h1,
+.azure h2,
+.azure h3,
+.azure h4,
+.azure h5,
+.azure h6 {
+  color: var(--text) !important;
+}
+
+.azure .display-4,
+.azure .display-5 {
+  color: var(--text) !important;
+}
+
+/* Card body text */
+.azure .card-body p {
+  color: var(--text) !important;
+}
+
+.azure .card-body .small {
+  color: var(--muted) !important;
 }
 
 </style>
