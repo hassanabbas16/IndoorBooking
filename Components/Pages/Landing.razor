@@ -1,0 +1,133 @@
+@page "/"
+@inject NavigationManager Nav
+
+<div class="landing-wrapper">
+  <!-- Animated background glows -->
+  <div class="bg-glow g1"></div>
+  <div class="bg-glow g2"></div>
+  <div class="bg-glow g3"></div>
+  <div class="bg-glow g4"></div>
+  <div class="bg-glow g5"></div>
+
+  <div class="landing-hero">
+    <div class="hero-card">
+      <div class="brand-pill animate-float">
+        <span class="pill-icon">👥</span>
+        <span>Group C • Section 7B</span>
+      </div>
+
+      <h1 class="hero-title">
+        <span class="title-accent">Indoor Sports</span>
+        <span class="title-main">Booking System</span>
+      </h1>
+
+      <div class="student-info">
+        <div class="info-icon">🎓</div>
+        <div class="info-content">
+          <p class="student-name">Syed Muhammad Hassan Naqvi</p>
+          <p class="student-id">22K-4393</p>
+        </div>
+      </div>
+
+      <div class="feature-pills">
+        <span class="mini-pill"><span class="mini-icon">⚡</span>Real-time Booking</span>
+        <span class="mini-pill"><span class="mini-icon">☁️</span>Azure Powered</span>
+        <span class="mini-pill"><span class="mini-icon">🔒</span>Secure & Scalable</span>
+      </div>
+
+      <button class="btn-hero" @onclick="GoHome">
+        <span class="btn-content">
+          <span class="btn-text">Get Started</span>
+          <span class="btn-icon">→</span>
+        </span>
+        <span class="btn-glow"></span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<style>
+  .landing-wrapper{position:relative;min-height:100vh;overflow:hidden;background:linear-gradient(180deg,#0b1220 0%,#0f172a 50%,#1e293b 100%);}
+  .bg-glow{position:fixed;pointer-events:none;z-index:0;filter:blur(80px) saturate(150%);opacity:.5;animation:pulse 8s ease-in-out infinite;}
+
+  .bg-glow.g1{width:600px;height:600px;left:-150px;top:-180px;background:radial-gradient(circle,rgba(96,165,250,.4) 0%,transparent 70%);animation-delay:0s;}
+  .bg-glow.g2{width:550px;height:550px;right:-160px;top:80px;background:radial-gradient(circle,rgba(165,180,252,.35) 0%,transparent 70%);animation-delay:2s;}
+  .bg-glow.g3{width:700px;height:700px;left:10%;bottom:-220px;background:radial-gradient(circle,rgba(52,211,153,.3) 0%,transparent 70%);animation-delay:4s;}
+  .bg-glow.g4{width:580px;height:580px;right:12%;bottom:-180px;background:radial-gradient(circle,rgba(248,113,113,.28) 0%,transparent 70%);animation-delay:6s;}
+  .bg-glow.g5{width:800px;height:800px;left:50%;top:45%;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(96,165,250,.2) 0%,transparent 75%);animation-delay:3s;}
+
+  /* ESCAPED: @@keyframes */
+  @@keyframes pulse{0%,100%{opacity:.5;transform:scale(1)}50%{opacity:.7;transform:scale(1.1)}}
+
+  .landing-hero{position:relative;z-index:1;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:4rem 1.5rem;}
+  .hero-card{max-width:920px;width:100%;text-align:center;color:#e7edf4;padding:4rem 3rem;border-radius:24px;background:linear-gradient(180deg,rgba(255,255,255,.05) 0%,rgba(255,255,255,.02) 100%);border:1px solid rgba(96,165,250,.2);box-shadow:0 20px 60px rgba(0,0,0,.4),0 0 0 1px rgba(96,165,250,.1) inset;backdrop-filter:blur(20px);position:relative;animation:fadeInUp .8s ease-out;}
+
+  /* ESCAPED: @@keyframes */
+  @@keyframes fadeInUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+
+  .brand-pill{display:inline-flex;align-items:center;gap:8px;margin-bottom:1.5rem;padding:.5rem 1.25rem;border-radius:999px;font-weight:700;font-size:.9rem;letter-spacing:.5px;background:linear-gradient(135deg,#60a5fa,#a5b4fc);color:#0b1220;box-shadow:0 4px 16px rgba(96,165,250,.4),inset 0 1px 0 rgba(255,255,255,.3);animation:fadeInDown .8s ease-out .2s both;}
+  .pill-icon{font-size:1rem;}
+  .animate-float{animation:float 3s ease-in-out infinite;}
+
+  /* ESCAPED: @@keyframes */
+  @@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+  @@keyframes fadeInDown{from{opacity:0;transform:translateY(-20px)}to{opacity:1;transform:translateY(0)}}
+
+  .hero-title{display:flex;flex-direction:column;gap:.5rem;margin-bottom:2rem;animation:fadeInUp .8s ease-out .3s both;}
+  .title-accent{font-size:clamp(2.5rem,6vw,4rem);font-weight:800;letter-spacing:-.5px;background:linear-gradient(135deg,#60a5fa 0%,#93c5fd 50%,#a5b4fc 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1.1;text-shadow:0 0 40px rgba(96,165,250,.3);}
+  .title-main{font-size:clamp(2.5rem,6vw,4rem);font-weight:900;letter-spacing:-.5px;color:#e7edf4;line-height:1.1;text-shadow:0 2px 20px rgba(0,0,0,.5);}
+
+  .student-info{display:flex;align-items:center;justify-content:center;gap:1rem;margin-bottom:2rem;padding:1.25rem 2rem;border-radius:16px;background:linear-gradient(135deg,rgba(96,165,250,.08),rgba(165,180,252,.05));border:1px solid rgba(96,165,250,.2);animation:fadeInUp .8s ease-out .4s both;}
+  .info-icon{font-size:2rem;filter:drop-shadow(0 2px 8px rgba(96,165,250,.4));}
+  .info-content{text-align:left;}
+  .student-name{font-size:1.15rem;font-weight:700;color:#e7edf4;margin:0;line-height:1.4;}
+  .student-id{font-size:.95rem;font-weight:600;color:#94a3b8;margin:0;letter-spacing:.5px;}
+
+  .feature-pills{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.75rem;margin-bottom:2.5rem;animation:fadeInUp .8s ease-out .5s both;}
+  .mini-pill{display:inline-flex;align-items:center;gap:6px;padding:.5rem 1rem;border-radius:999px;font-size:.85rem;font-weight:600;color:#e7edf4;background:rgba(96,165,250,.1);border:1px solid rgba(96,165,250,.3);transition:.3s;}
+  .mini-pill:hover{transform:translateY(-2px);background:rgba(96,165,250,.15);border-color:rgba(96,165,250,.5);box-shadow:0 6px 20px rgba(96,165,250,.2);}
+  .mini-icon{font-size:1rem;}
+
+  .btn-hero{position:relative;display:inline-flex;align-items:center;justify-content:center;padding:1.1rem 3rem;font-size:1.1rem;font-weight:700;color:#0b1220;background:linear-gradient(135deg,#60a5fa,#a5b4fc);border:none;border-radius:14px;box-shadow:0 8px 32px rgba(96,165,250,.4),inset 0 1px 0 rgba(255,255,255,.3);cursor:pointer;overflow:hidden;transition:.3s cubic-bezier(.4,0,.2,1);animation:fadeInUp .8s ease-out .6s both;}
+  .btn-content{position:relative;z-index:2;display:flex;align-items:center;gap:.75rem;}
+  .btn-icon{font-size:1.4rem;font-weight:700;transition:transform .3s cubic-bezier(.4,0,.2,1);}
+  .btn-glow{position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,255,255,.3),transparent);opacity:0;transition:opacity .3s ease;}
+  .btn-hero:hover{transform:translateY(-4px) scale(1.02);box-shadow:0 16px 48px rgba(96,165,250,.5),inset 0 1px 0 rgba(255,255,255,.4);}
+  .btn-hero:hover .btn-icon{transform:translateX(4px);}
+  .btn-hero:hover .btn-glow{opacity:1;}
+  .btn-hero:active{transform:translateY(-2px) scale(.98);}
+
+  .hero-decoration{display:flex;align-items:center;justify-content:center;gap:1rem;margin-top:3rem;animation:fadeIn 1s ease-out .8s both;}
+  .deco-line{width:60px;height:1px;background:linear-gradient(90deg,transparent,rgba(96,165,250,.5),transparent);}
+  .deco-text{font-size:.8rem;font-weight:600;color:#64748b;letter-spacing:1px;text-transform:uppercase;}
+
+  /* ESCAPED: @@keyframes */
+  @@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+
+  /* ESCAPED: @@media queries */
+  @@media (max-width:768px){
+    .hero-card{padding:3rem 2rem;}
+    .student-info{flex-direction:column;text-align:center;gap:.75rem;}
+    .info-content{text-align:center;}
+    .feature-pills{gap:.5rem;}
+    .mini-pill{font-size:.8rem;padding:.4rem .85rem;}
+    .btn-hero{padding:1rem 2.5rem;font-size:1rem;}
+    .bg-glow{filter:blur(60px);opacity:.4;}
+  }
+
+  @@media (max-width:576px){
+    .landing-hero{padding:2rem 1rem;}
+    .hero-card{padding:2.5rem 1.5rem;border-radius:20px;}
+    .brand-pill{font-size:.8rem;padding:.4rem 1rem;}
+    .title-accent,.title-main{font-size:clamp(2rem,8vw,2.5rem);}
+    .student-name{font-size:1rem;}
+    .student-id{font-size:.85rem;}
+    .btn-hero{width:100%;padding:1rem 2rem;}
+    .hero-decoration{margin-top:2rem;}
+    .deco-line{width:40px;}
+  }
+</style>
+
+@code {
+    private void GoHome() => Nav.NavigateTo("/home");
+}

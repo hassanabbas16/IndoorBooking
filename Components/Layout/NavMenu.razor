@@ -1,0 +1,49 @@
+﻿@using Microsoft.AspNetCore.Components.Routing
+
+<nav class="navbar navbar-expand-lg navbar-dark navbar-glass site-header sticky-top">
+  <div class="navbox">
+    <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="/">
+      <div class="brand-logo-nav">
+        <span style="font-size:1.3rem">🏟️</span>
+      </div>
+      <div class="brand-text">
+        <span class="brand-name">Indoor Booking</span>
+        <span class="brand-tagline">Smart Venue Management</span>
+      </div>
+    </a>
+
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#topnav"
+            aria-controls="topnav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="topnav">
+      <ul class="navbar-nav ms-auto gap-2">
+        <li class="nav-item">
+          <NavLink class="nav-link px-3" href="/home" Match="NavLinkMatch.All">
+            <span class="nav-icon">🏠</span>
+            <span>Home</span>
+          </NavLink>
+        </li>
+        <li class="nav-item">
+          <NavLink class="nav-link px-3" href="/architecture">
+            <span class="nav-icon">🏗️</span>
+            <span>Architecture</span>
+          </NavLink>
+        </li>
+        <li class="nav-item">
+          <NavLink class="nav-link px-3" href="/azure-services">
+            <span class="nav-icon">☁️</span>
+            <span>Azure Services</span>
+          </NavLink>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link nav-cta" href="/get-started">
+            <span>Get Started</span>
+            <span class="nav-arrow">→</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>

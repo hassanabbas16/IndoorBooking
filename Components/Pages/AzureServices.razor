@@ -1,0 +1,501 @@
+@page "/azure-services"
+
+<PageTitle>Azure Services - Indoor Sports Booking System</PageTitle>
+
+<div class="container-fluid px-4 py-5 isbs azure">
+    <!-- Hero Section (same as Index/Arch feel) -->
+    <div class="hero-section mb-5">
+        <div class="border-start border-primary border-4 ps-4 py-3 bg-primary bg-opacity-10 rounded-end">
+            <h1 class="display-4 fw-bold text-dark mb-2">Azure Services</h1>
+            <p class="lead text-secondary mb-0">Cloud infrastructure and service integration strategy</p>
+            <div class="d-flex flex-wrap gap-3 align-items-center mt-3">
+                <span class="badge fs-6 px-3 py-2">Group C</span>
+                <span class="text-muted">Section 7B</span>
+                <span class="text-muted">Cloud Computing Project 2025</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Intro -->
+    <section class="mb-5">
+        <div class="content-text">
+            <p class="fs-5 text-dark lh-lg">
+                Our implementation leverages Azure's free-tier and student benefits to build a production-ready system without upfront infrastructure costs. This approach demonstrates how modern cloud platforms enable rapid prototyping and deployment while maintaining paths to enterprise scalability. Each service selection balances functionality, cost-efficiency, and learning objectives for academic cloud computing projects.
+            </p>
+        </div>
+    </section>
+
+    <!-- Services Table -->
+    <section class="mb-5">
+        <h2 class="fw-bold mb-4">Service Utilization Overview</h2>
+        <div class="table-responsive shadow-sm card p-0">
+            <table class="table table-sm mb-0 azure-table">
+                <thead>
+                    <tr>
+                        <th scope="col" class="fw-bold">Azure Service</th>
+                        <th scope="col" class="fw-bold">Purpose</th>
+                        <th scope="col" class="fw-bold">Pricing Tier</th>
+                        <th scope="col" class="fw-bold">Key Features</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="fw-bold text-primary">Azure App Service</td>
+                        <td>Hosting Blazor Server web application with automatic scaling and deployment</td>
+                        <td><span class="chip chip-ok">Free Tier (F1)</span></td>
+                        <td>
+                            <ul class="small mb-0 ps-3">
+                                <li>60 CPU minutes/day</li>
+                                <li>1 GB RAM</li>
+                                <li>Custom domain support</li>
+                                <li>Always-on availability</li>
+                            </ul>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="fw-bold text-primary">Azure SQL Database</td>
+                        <td>Relational database for bookings, venues, users, and reviews</td>
+                        <td><span class="chip chip-ok">Free Tier (32 MB)</span></td>
+                        <td>
+                            <ul class="small mb-0 ps-3">
+                                <li>32 MB storage limit</li>
+                                <li>Automatic backups</li>
+                                <li>Point-in-time restore</li>
+                                <li>Built-in security</li>
+                            </ul>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="fw-bold text-primary">Azure Blob Storage</td>
+                        <td>Storage for venue images, documents, and media files</td>
+                        <td><span class="chip chip-ok">Free Tier (5 GB)</span></td>
+                        <td>
+                            <ul class="small mb-0 ps-3">
+                                <li>5 GB storage included</li>
+                                <li>Hot/Cool/Archive tiers</li>
+                                <li>Geo-redundancy options</li>
+                                <li>CDN integration</li>
+                            </ul>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="fw-bold text-primary">Azure AD B2C</td>
+                        <td>Identity management, authentication, and authorization</td>
+                        <td><span class="chip">50k MAU Free</span></td>
+                        <td>
+                            <ul class="small mb-0 ps-3">
+                                <li>50,000 monthly users</li>
+                                <li>Social identity providers</li>
+                                <li>Multi-factor authentication</li>
+                                <li>Custom policies</li>
+                            </ul>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="fw-bold text-primary">Application Insights</td>
+                        <td>Performance monitoring, logging, and application analytics</td>
+                        <td><span class="chip chip-ok">Free Tier (5 GB/month)</span></td>
+                        <td>
+                            <ul class="small mb-0 ps-3">
+                                <li>5 GB data ingestion</li>
+                                <li>Real-time metrics</li>
+                                <li>Exception tracking</li>
+                                <li>Custom telemetry</li>
+                            </ul>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="fw-bold text-primary">Azure Monitor</td>
+                        <td>Infrastructure monitoring, alerts, and diagnostics</td>
+                        <td><span class="chip chip-ok">Included</span></td>
+                        <td>
+                            <ul class="small mb-0 ps-3">
+                                <li>Platform metrics</li>
+                                <li>Activity logs</li>
+                                <li>Alert notifications</li>
+                                <li>Dashboards</li>
+                            </ul>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Detailed Service Cards -->
+    <section class="mb-5">
+        <h2 class="fw-bold mb-4">Detailed Service Analysis</h2>
+        <div class="row g-4">
+            <!-- App Service Card -->
+            <div class="col-lg-6">
+                <div class="card h-100 shadow-sm tone">
+                    <div class="card-head">
+                        <h4 class="mb-0">Azure App Service</h4>
+                        <span class="tag">Hosting & Deployment</span>
+                    </div>
+                    <div class="card-body">
+                        <p class="mb-3">
+                            Azure App Service provides a fully managed platform for hosting our Blazor Server application. The service handles infrastructure management, automatic OS patching, and load balancing, allowing our team to focus on application development rather than server maintenance.
+                        </p>
+                        <div class="panel mb-3">
+                            <h6 class="fw-bold mb-2">Why Free Tier?</h6>
+                            <p class="small mb-0">
+                                The F1 tier offers enough resources for academic demos and prototypes. Includes custom domains and SSL. Perfect for development and presentations.
+                            </p>
+                        </div>
+                        <div class="panel panel-accent">
+                            <h6 class="fw-bold mb-2">Scalability Path</h6>
+                            <p class="small mb-0">
+                                Seamless upgrade to Basic/Standard tiers for production. Vertical & horizontal scaling without code changes. Deployment slots for zero-downtime releases.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SQL Database Card -->
+            <div class="col-lg-6">
+                <div class="card h-100 shadow-sm tone">
+                    <div class="card-head">
+                        <h4 class="mb-0">Azure SQL Database</h4>
+                        <span class="tag">Relational Data Storage</span>
+                    </div>
+                    <div class="card-body">
+                        <p class="mb-3">
+                            Azure SQL Database manages structured data for bookings, venues, users, and reviews with zero infra management.
+                        </p>
+                        <div class="panel mb-3">
+                            <h6 class="fw-bold mb-2">Why Free Tier?</h6>
+                            <p class="small mb-0">
+                                32 MB storage for proofs-of-concept with backups and encryption. Ideal for our development dataset.
+                            </p>
+                        </div>
+                        <div class="panel panel-accent">
+                            <h6 class="fw-bold mb-2">Security Features</h6>
+                            <p class="small mb-0">
+                                TDE encryption, firewall rules, Azure AD auth, threat protection, vulnerability assessments, and compliance.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Blob Storage -->
+            <div class="col-lg-6">
+                <div class="card h-100 shadow-sm tone">
+                    <div class="card-head">
+                        <h4 class="mb-0">Azure Blob Storage</h4>
+                        <span class="tag">Unstructured Data</span>
+                    </div>
+                    <div class="card-body">
+                        <p class="mb-3">
+                            Stores venue images, documents, and media with massive scalability and low cost.
+                        </p>
+                        <div class="panel mb-3">
+                            <h6 class="fw-bold mb-2">Storage Organization</h6>
+                            <p class="small mb-0">
+                                Public container for venue images; private containers for admin docs with SAS tokens. Lifecycle policies automate archiving.
+                            </p>
+                        </div>
+                        <div class="panel panel-accent">
+                            <h6 class="fw-bold mb-2">Performance Optimization</h6>
+                            <p class="small mb-0">
+                                Azure CDN, hot/cool tiers, parallel uploads, and geo-replication for durability.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Azure AD B2C -->
+            <div class="col-lg-6">
+                <div class="card h-100 shadow-sm tone">
+                    <div class="card-head">
+                        <h4 class="mb-0">Azure AD B2C</h4>
+                        <span class="tag">Identity Management</span>
+                    </div>
+                    <div class="card-body">
+                        <p class="mb-3">
+                            Consumer identity & access with social logins, MFA, and role-based access control.
+                        </p>
+                        <div class="panel mb-3">
+                            <h6 class="fw-bold mb-2">Authentication Flows</h6>
+                            <p class="small mb-0">
+                                Separate user journeys for customers/vendors. Custom branding. MFA support.
+                            </p>
+                        </div>
+                        <div class="panel panel-accent">
+                            <h6 class="fw-bold mb-2">Security Standards</h6>
+                            <p class="small mb-0">
+                                OAuth 2.0 / OIDC, token-based auth with refresh, conditional access, GDPR compliant.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- App Insights -->
+            <div class="col-lg-6">
+                <div class="card h-100 shadow-sm tone">
+                    <div class="card-head">
+                        <h4 class="mb-0">Application Insights</h4>
+                        <span class="tag">Performance Monitoring</span>
+                    </div>
+                    <div class="card-body">
+                        <p class="mb-3">
+                            Real-time application performance, exception tracking, user behavior analytics.
+                        </p>
+                        <div class="panel mb-3">
+                            <h6 class="fw-bold mb-2">Telemetry Data</h6>
+                            <p class="small mb-0">
+                                Requests, dependencies, exceptions, page views; custom events for bookings & searches.
+                            </p>
+                        </div>
+                        <div class="panel panel-accent">
+                            <h6 class="fw-bold mb-2">Proactive Monitoring</h6>
+                            <p class="small mb-0">
+                                Smart detection, availability tests, alerts, and Live Metrics for realtime debugging.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Azure Monitor -->
+            <div class="col-lg-6">
+                <div class="card h-100 shadow-sm tone">
+                    <div class="card-head">
+                        <h4 class="mb-0">Azure Monitor</h4>
+                        <span class="tag">Infrastructure Monitoring</span>
+                    </div>
+                    <div class="card-body">
+                        <p class="mb-3">
+                            Unified telemetry, dashboards, and automation across Azure resources.
+                        </p>
+                        <div class="panel mb-3">
+                            <h6 class="fw-bold mb-2">Metrics & Logs</h6>
+                            <p class="small mb-0">
+                                Platform metrics, activity logs, diagnostic routing to Storage/Log Analytics. KQL queries.
+                            </p>
+                        </div>
+                        <div class="panel panel-accent">
+                            <h6 class="fw-bold mb-2">Alerting System</h6>
+                            <p class="small mb-0">
+                                Threshold & log alerts with smart grouping. Action groups via email/webhooks/Functions.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cost Analysis -->
+    <section class="mb-5">
+        <h2 class="fw-bold mb-4">Cost Analysis & Budget</h2>
+        <div class="row g-4">
+            <div class="col-lg-4">
+                <div class="card h-100 tone center">
+                    <div class="card-body">
+                        <h3 class="display-5 fw-bold text-accent mb-2">$0</h3>
+                        <p class="fw-bold mb-3">Monthly Development Cost</p>
+                        <p class="small text-muted">All services stay within free-tier limits during the academic phase.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="card h-100 tone center">
+                    <div class="card-body">
+                        <h3 class="display-5 fw-bold text-accent mb-2">~$15</h3>
+                        <p class="fw-bold mb-3">Est. Production Cost</p>
+                        <p class="small text-muted">Basic App Service + expanded SQL database for moderate traffic.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="card h-100 tone center">
+                    <div class="card-body">
+                        <h3 class="display-5 fw-bold text-accent mb-2">~$50</h3>
+                        <p class="fw-bold mb-3">Scale-Up Scenario</p>
+                        <p class="small text-muted">Standard tiers with autoscale, Traffic Manager, and deeper monitoring.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="mb-5">
+        <h2 class="fw-bold mb-4">Integration & Scalability Benefits</h2>
+        <div class="row g-4">
+            @* 4 compact benefit cards *@
+            <div class="col-md-6">
+                <div class="card h-100 tone">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="pill"></div>
+                            <h5 class="mb-0 fw-bold">Seamless Integration</h5>
+                        </div>
+                        <p class="text-muted">
+                            Native integration via ARM, single sign-on, unified portal. Consistent SDKs reduce complexity.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card h-100 tone">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="pill"></div>
+                            <h5 class="mb-0 fw-bold">Elastic Scalability</h5>
+                        </div>
+                        <p class="text-muted">
+                            Independent scaling per service. Autoscale rules handle spikes. Global reach via Azure edge.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card h-100 tone">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="pill"></div>
+                            <h5 class="mb-0 fw-bold">Enterprise Security</h5>
+                        </div>
+                        <p class="text-muted">
+                            DDoS protection, firewalls, encryption at rest/in transit, and compliance certifications.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card h-100 tone">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="pill"></div>
+                            <h5 class="mb-0 fw-bold">DevOps Ready</h5>
+                        </div>
+                        <p class="text-muted">
+                            CI/CD with GitHub Actions/Azure DevOps. IaC templates. Slots for testing and safe rollbacks.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+
+<style>
+/* Reuse the .isbs palette (already present on your index) */
+.azure .text-dark{ color:var(--text)!important; }
+.azure .text-secondary,.azure .text-muted{ color:var(--muted)!important; }
+
+/* Hero = same look as Index */
+.azure .hero-section .border-start{
+  border-left-width: 6px !important;
+  border-left-color: rgba(147,197,253,.55) !important;
+}
+.azure .hero-section > .rounded-end{
+  border-radius: 14px !important;                /* thin outline like index */
+  background: linear-gradient(180deg,
+              rgba(96,165,250,.18),
+              rgba(96,165,250,.10)) !important;            /* same soft blue wash */
+  box-shadow: var(--shadow);
+}
+
+
+/* Content width */
+.content-text{ max-width:900px; }
+
+/* Cards: unified dark tone (no rainbow) */
+.azure .card.tone{
+  background: linear-gradient(180deg, var(--surface), rgba(255,255,255,.02));
+  border:1px solid rgba(255,255,255,.08);
+  border-radius: var(--radius);
+  color:var(--text);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.azure .card.tone:hover{ transform:translateY(-3px); box-shadow:0 12px 28px rgba(0,0,0,.28); }
+
+/* Compact header for detail cards */
+.azure .card-head{
+  display:flex; align-items:center; justify-content:space-between;
+  gap:.75rem; padding: .9rem 1rem .2rem 1rem;
+}
+.azure .card-head h4{ margin:0; }
+.azure .tag{
+  background: linear-gradient(180deg, var(--brand), var(--brand-2));
+  color:#0b1220; border-radius:999px; padding:.25rem .6rem; font-weight:700; font-size:.8rem;
+}
+
+/* Soft panels inside card body */
+.azure .panel{
+  border:1px solid rgba(255,255,255,.10);
+  background: linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.02));
+  border-radius:12px; padding: .9rem .9rem;
+}
+.azure .panel-accent{
+  border-color: rgba(96,165,250,.35);
+  background: rgba(96,165,250,.10);
+}
+
+/* Cost cards center text + accent numbers */
+.azure .center{ text-align:center; }
+.azure .text-accent{ color: var(--brand)!important; }
+
+/* Small accent pill used in benefit cards */
+.azure .pill{ width:10px; height:10px; border-radius:999px; background:linear-gradient(180deg, var(--brand), var(--brand-2)); margin-right:.6rem; }
+
+/* ---------------- Table (dark) ---------------- */
+.azure .azure-table{
+  color:var(--text);
+  border-collapse: separate;
+  border-spacing: 0;
+}
+.azure .azure-table thead tr{
+  background: linear-gradient(180deg, rgba(96,165,250,.16), rgba(96,165,250,.10));
+}
+.azure .azure-table th{
+  color:var(--text); border-bottom:1px solid rgba(255,255,255,.10)!important;
+}
+.azure .azure-table td, .azure .azure-table th{
+  border-color: rgba(255,255,255,.08)!important;
+}
+.azure .azure-table tbody tr:nth-child(odd){
+  background: rgba(255,255,255,.015);
+}
+.azure .azure-table tbody tr:hover{
+  background: rgba(96,165,250,.06);
+}
+
+/* Replaces Bootstrap's bright badges with dark-friendly chips */
+.azure .chip{
+  display:inline-block; border-radius:999px; padding:.2rem .6rem;
+  border:1px solid rgba(255,255,255,.14);
+  color:var(--text); background: rgba(255,255,255,.06);
+  font-weight:600; font-size:.8rem;
+}
+.azure .chip-ok{
+  border-color: rgba(52,211,153,.35);
+  background: rgba(52,211,153,.10);
+}
+
+/* Ensure all default bright utilities are neutralized on dark */
+.azure .bg-light{ background: rgba(255,255,255,.06)!important; color: var(--text)!important; }
+.azure .bg-primary,.azure .bg-warning,.azure .bg-success,.azure .bg-info,.azure .bg-danger{ background: transparent!important; }
+.azure .text-primary{ color: var(--brand)!important; }
+
+/* Table padding + alignment */
+.azure .azure-table th,
+.azure .azure-table td{
+  padding: 14px 18px !important;   /* increase cell padding */
+  vertical-align: middle;          /* center content vertically */
+}
+
+/* Optional: a touch more breathing room in the container */
+.azure .table-responsive.card{
+  padding: 6px 6px 0 6px;          /* soft inset around the table */
+  border-radius: var(--radius);
+}
+
+</style>
