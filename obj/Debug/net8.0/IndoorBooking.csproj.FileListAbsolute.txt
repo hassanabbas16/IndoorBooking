@@ -27,3 +27,4 @@ C:\Users\Newtation\Desktop\Projects\ICC Proj\IndoorBooking\obj\Debug\net8.0\refi
 C:\Users\Newtation\Desktop\Projects\ICC Proj\IndoorBooking\obj\Debug\net8.0\IndoorBooking.pdb
 C:\Users\Newtation\Desktop\Projects\ICC Proj\IndoorBooking\obj\Debug\net8.0\IndoorBooking.genruntimeconfig.cache
 C:\Users\Newtation\Desktop\Projects\ICC Proj\IndoorBooking\obj\Debug\net8.0\ref\IndoorBooking.dll
+C:\Users\Newtation\Desktop\Projects\ICC Proj\IndoorBooking\obj\Debug\net8.0\IndoorBooking.sourcelink.json
